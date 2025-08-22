@@ -1,4 +1,4 @@
-# # # Informe – Montaje y Programación del *Almacén de Gran Altura* de fischertechnik
+# Informe – Montaje y Programación del *Almacén de Gran Altura* de fischertechnik
 
 ## Resumen General  
 El presente documento describe el proceso de montaje y programación del sistema didáctico *Almacén de Gran Altura* de fischertechnik, utilizando el entorno de programación **ROBO Pro Coding** y el controlador **ROBO TX Automation Robots**.  
@@ -14,33 +14,40 @@ El uso de almacenes automáticos es una tendencia clave en la **industria 4.0**,
 La implementación del sistema *Almacén de Gran Altura* de fischertechnik junto con el controlador ROBO TX Automation Robots y los sensores de fin de carrera permite construir un sistema de almacenamiento automatizado a escala que replica el funcionamiento de los sistemas AS/RS utilizados en la industria. Esto, junto con la programación en ROBO Pro Coding, que cumple el papel de coordinar las acciones de los motores y la lectura de sensores, actúa como la “lógica de control” del sistema, permitiendo la integración de hardware y software en un entorno modular y didáctico.
   
 
-## Estructura del Documento / Wiki  
+## Parte II – Solución Propuesta  
+### Restricciones de diseño identificadas
 
-El documento está organizado en seis partes principales:  
+Durante la construcción del prototipo del “Depósito de Prateleira Alta” utilizando fichas de Fischertechnik, la primera restricción de diseño se presentó en la disponibilidad de componentes. El manual de construcción sugería piezas específicas, entre ellas un palo metálico de 260 mm, que no se encontraba disponible dentro del kit. Esta limitación obligó a replantear la continuidad del diseño a partir del paso 4 de las instrucciones. Posteriormente, en la fase del paso 8, esta ausencia se hizo más crítica, ya que el ensamblaje con otras piezas se veía afectado por las dimensiones no estándar de los sustitutos. Otro factor de restricción fue la estabilidad estructural: al implementar variaciones en los ejes y carriles, surgieron problemas de fricción y bloqueo en el motor, lo que obligó a modificar el tornillo vertical inicial por un sistema de carril. Finalmente, hacia el paso 29, las restricciones en la longitud de los palos metálicos impactaron en la distancia de los componentes, reduciendo el espacio disponible y exigiendo ajustes en la disposición del almacén para garantizar la operatividad de la máquina.
 
-### Parte II – Solución Propuesta  
-- Restricciones de diseño identificadas.  
-- Arquitectura propuesta del sistema (hardware + software).  
-- Desarrollo teórico modular: criterios de diseño establecidos.  
-- Estándares de diseño de ingeniería aplicados.  
+### Arquitectura propuesta del sistema (hardware + software)
 
-### Parte III – Configuración Experimental, Resultados y Análisis  
+El sistema diseñado se concibe bajo una arquitectura modular que integra componentes de hardware y software. Desde el punto de vista del hardware, la estructura física está constituida por la plataforma de Fischertechnik adaptada, con un sistema de elevación vertical basado en carriles, un motor encargado del movimiento principal, y sensores de activación mediante botones que definen los límites de desplazamiento. La modificación de elementos estructurales fue necesaria para compensar la falta de componentes originales, dando como resultado un diseño híbrido entre la guía inicial y la solución práctica planteada por el equipo. Por su parte, el software tendrá la función de controlar los movimientos del motor, garantizar la precisión en los desplazamientos y coordinar las señales de los sensores, asegurando la interacción correcta entre el mecanismo de elevación y el sistema de almacenamiento.
+
+### Desarrollo teórico modular: criterios de diseño establecidos
+
+En cuanto al desarrollo teórico modular, el diseño se fundamentó en criterios de adaptabilidad y funcionalidad. El criterio principal fue garantizar que, a pesar de la ausencia de piezas originales, el sistema pudiera mantener un movimiento vertical estable y controlado. Esto llevó a la decisión de sustituir el tornillo vertical por un carril, priorizando la reducción de fricción y la alineación precisa del mecanismo. Adicionalmente, se adoptó el criterio de compatibilidad estructural, buscando que cada modificación no comprometiera la capacidad del motor ni el acceso al almacén. Finalmente, se mantuvo el principio de modularidad, asegurando que las adaptaciones realizadas pudieran ser integradas sin alterar completamente el sistema, permitiendo así que el software se ajustara a la nueva configuración sin mayores cambios en la lógica de control.
+
+### Estándares de diseño de ingeniería aplicados
+
+Durante el proceso se aplicaron estándares básicos de diseño de ingeniería relacionados con la ergonomía mecánica, la estabilidad estructural y la eficiencia funcional. En primer lugar, se priorizó la precisión en la alineación de los componentes verticales, garantizando que el movimiento del carril fuera recto y constante. En segundo lugar, se aplicó el principio de minimización de fricción en los puntos de contacto entre el motor y los elementos móviles, lo cual permitió evitar bloqueos y sobrecarga en el sistema. Asimismo, se procuró mantener la proporcionalidad de fuerzas y cargas en la estructura para prevenir desbalances que comprometieran el funcionamiento. Aunque las adaptaciones implicaron alejarse parcialmente del diseño original, se respetaron los estándares de seguridad y confiabilidad en el ensamblaje, asegurando que la máquina cumpliera con su propósito de almacenamiento a pesar de las limitaciones materiales.
+
+## Parte III – Configuración Experimental, Resultados y Análisis  
 - Montaje físico del almacén.  
 - Programación de las rutinas de referencia y de movimiento.  
 - Ejecución de pruebas experimentales.  
 - Análisis de resultados obtenidos.  
 
-### Parte IV – Autoevaluación del Protocolo de Pruebas  
+## Parte IV – Autoevaluación del Protocolo de Pruebas  
 - Validación del diseño experimental.  
 - Evaluación de la robustez y confiabilidad de las pruebas.  
 - Identificación de errores y mejoras posibles.  
 
-### Parte V – Conclusiones  
+## Parte V – Conclusiones  
 - Principales hallazgos del montaje y la programación.  
 - Lecciones aprendidas en términos de diseño y ejecución.  
 - Proyecciones hacia futuras mejoras o ampliaciones del sistema.  
 
-### Parte VI – Anexos  
+## Parte VI – Anexos  
 - Diagramas de conexión.  
 - Fragmentos de código en ROBO Pro Coding.  
 - Fotografías del montaje físico.  

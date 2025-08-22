@@ -106,7 +106,7 @@ def reference_all():
     display.clear()
     display.draw_text(10, 10, "Referencia completa")
     sleep(1)
----
+```
 
 También se programaron funciones para determinar como se mueve el brazo en cada eje, estas fueron:
 
@@ -149,3 +149,4 @@ def fork_down():
         check_stop()
         sleep(0.01)
     TXT_M_M3_motor.stop()
+```

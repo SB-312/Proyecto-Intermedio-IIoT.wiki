@@ -52,6 +52,36 @@ Durante la construcción del prototipo del *Almacén de Gran Altura* utilizando 
 
 El sistema diseñado se concibe bajo una arquitectura modular que integra componentes de hardware y software. Desde el punto de vista del hardware, la estructura física está constituida por la plataforma de Fischertechnik adaptada, con un sistema de elevación vertical basado en carriles, motores encargados del movimiento, y sensores de activación mediante botones que definen los límites de desplazamiento. La modificación de elementos estructurales fue necesaria para compensar la falta de componentes originales, dando como resultado un diseño híbrido entre la guía inicial y la solución práctica planteada por el equipo. Por su parte, el software tendrá la función de controlar los movimientos del motor, garantizar la precisión en los desplazamientos y coordinar las señales de los sensores, asegurando la interacción correcta entre el mecanismo de elevación y el sistema de almacenamiento.
 
++---------------------------+
+|   Programa Principal      |
+|  (loop, setup, tareas)    |
++---------------------------+
+          |
+          v
++---------------------------+
+|   Controlador TXT         |
+|  (lib.controller, display)|
++---------------------------+
+   |             |             |
+   v             v             v
++------+     +--------+     +--------+
+|Motor |     |Encoder |     |Switch  |
+| M1   |     | (M1)   |     | I1..I6 |
++------+     +--------+     +--------+
+   |                            |
+   v                            v
++------+                   +--------+
+|Motor |                   |Botones |
+| M2   |                   | I5/I6  |
++------+                   +--------+
+   |
+   v
++------+
+|Motor |
+| M3   |
++------+
+
+
 ### Desarrollo teórico modular: criterios de diseño establecidos
 
 En cuanto al desarrollo teórico modular, el diseño se fundamentó en criterios de adaptabilidad y funcionalidad. El criterio principal fue garantizar que, a pesar de la ausencia de piezas originales, el sistema pudiera mantener un movimiento vertical estable y controlado. Esto llevó a la decisión de sustituir el tornillo vertical por un carril, priorizando la reducción de fricción y la alineación precisa del mecanismo. Adicionalmente, se adoptó el criterio de compatibilidad estructural, buscando que cada modificación no comprometiera la capacidad del motor ni el acceso al almacén. Finalmente, se mantuvo el principio de modularidad, asegurando que las adaptaciones realizadas pudieran ser integradas sin alterar completamente el sistema, permitiendo así que el software se ajustara a la nueva configuración sin mayores cambios en la lógica de control.
@@ -59,5 +89,4 @@ En cuanto al desarrollo teórico modular, el diseño se fundamentó en criterios
 ### Estándares de diseño de ingeniería aplicados
 
 Durante el proceso se aplicaron estándares básicos de diseño de ingeniería relacionados con la ergonomía mecánica, la estabilidad estructural y la eficiencia funcional. En primer lugar, se priorizó la precisión en la alineación de los componentes verticales, garantizando que el movimiento del carril fuera recto y constante. En segundo lugar, se aplicó el principio de minimización de fricción en los puntos de contacto entre el motor y los elementos móviles, lo cual permitió evitar bloqueos y sobrecarga en el sistema. Asimismo, se procuró mantener la proporcionalidad de fuerzas y cargas en la estructura para prevenir desbalances que comprometieran el funcionamiento. Aunque las adaptaciones implicaron alejarse parcialmente del diseño original, se respetaron los estándares de seguridad y confiabilidad en el ensamblaje, asegurando que la máquina cumpliera con su propósito de almacenamiento a pesar de las limitaciones materiales.
-
 

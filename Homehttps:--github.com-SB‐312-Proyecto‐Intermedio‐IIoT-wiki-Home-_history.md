@@ -52,35 +52,17 @@ Durante la construcción del prototipo del *Almacén de Gran Altura* utilizando 
 
 El sistema diseñado se concibe bajo una arquitectura modular que integra componentes de hardware y software. Desde el punto de vista del hardware, la estructura física está constituida por la plataforma de Fischertechnik adaptada, con un sistema de elevación vertical basado en carriles, motores encargados del movimiento, y sensores de activación mediante botones que definen los límites de desplazamiento. La modificación de elementos estructurales fue necesaria para compensar la falta de componentes originales, dando como resultado un diseño híbrido entre la guía inicial y la solución práctica planteada por el equipo. Por su parte, el software tendrá la función de controlar los movimientos del motor, garantizar la precisión en los desplazamientos y coordinar las señales de los sensores, asegurando la interacción correcta entre el mecanismo de elevación y el sistema de almacenamiento.
 
-+---------------------------+
-|   Programa Principal      |
-|  (loop, setup, tareas)    |
-+---------------------------+
-          |
-          v
-+---------------------------+
-|   Controlador TXT         |
-|  (lib.controller, display)|
-+---------------------------+
-   |             |             |
-   v             v             v
-+------+     +--------+     +--------+
-|Motor |     |Encoder |     |Switch  |
-| M1   |     | (M1)   |     | I1..I6 |
-+------+     +--------+     +--------+
-   |                            |
-   v                            v
-+------+                   +--------+
-|Motor |                   |Botones |
-| M2   |                   | I5/I6  |
-+------+                   +--------+
-   |
-   v
-+------+
-|Motor |
-| M3   |
-+------+
+```mermaid
+flowchart TD
+    A[Programa Principal<br/>(loop, setup, tareas)] --> B[Controlador TXT<br/>(lib.controller, display)]
+    B --> C[Motor M1 (Encoder)]
+    B --> D[Motor M2 (Normal)]
+    B --> E[Motor M3 (Normal)]
+    B --> F[Sensores / Botones I1..I6]
 
+    F -->|I2/I3/I4| D
+    F -->|I5 (Inicio)| A
+    F -->|I6 (Parada)| A
 
 ### Desarrollo teórico modular: criterios de diseño establecidos
 

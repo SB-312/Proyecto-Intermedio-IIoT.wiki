@@ -22,11 +22,9 @@ La implementación del sistema *Almacén de Gran Altura* de fischertechnik junto
 ### # Configuración Experimental, Resultados y Análisis  
 - Montaje físico.  
 - Programación de las rutinas de referencia y de movimiento.  
-- Ejecución de pruebas experimentales.  
-- Análisis de resultados obtenidos.  
+- Resultado y análisis.  
 
-### # Autoevaluación del Protocolo de Pruebas  
-- Validación del diseño experimental.  
+### # Autoevaluación del Protocolo de Pruebas   
 - Evaluación de la robustez y confiabilidad de las pruebas.  
 - Identificación de errores y mejoras posibles.  
 
@@ -35,11 +33,8 @@ La implementación del sistema *Almacén de Gran Altura* de fischertechnik junto
 - Lecciones aprendidas en términos de diseño y ejecución.  
 - Proyecciones hacia futuras mejoras o ampliaciones del sistema.  
 
-### # Anexos  
-- Diagramas de conexión.  
+### # Anexos   
 - Fragmentos de código en ROBO Pro Coding.  
-- Fotografías del montaje físico.  
-- Tablas de resultados experimentales. 
 
 ## Solución Propuesta  
 ### Restricciones de diseño identificadas
@@ -116,7 +111,7 @@ def move_x_to(pos):
     TXT_M_M1_encodermotor.wait_for()
 
 def fork_forward():
-    TXT_M_M2_motor.set_speed(150, Motor.CW) #Velocidad y direccion
+    TXT_M_M2_motor.set_speed(150, Motor.CW) #Velocidad y dirección
     TXT_M_M2_motor.start_sync()
     while not TXT_I4_switch.state():
         check_stop()
@@ -124,7 +119,7 @@ def fork_forward():
     TXT_M_M2_motor.stop()
 
 def fork_backward():
-    TXT_M_M2_motor.set_speed(150, Motor.CCW) #Velocidad y direccion
+    TXT_M_M2_motor.set_speed(150, Motor.CCW) #Velocidad y dirección
     TXT_M_M2_motor.start_sync()
     while not TXT_I2_switch.state():
         check_stop()
@@ -132,7 +127,7 @@ def fork_backward():
     TXT_M_M2_motor.stop()
 
 def fork_up():
-    TXT_M_M3_motor.set_speed(150, Motor.CW) #Velocidad y direccion
+    TXT_M_M3_motor.set_speed(150, Motor.CW) #Velocidad y dirección
     TXT_M_M3_motor.start_sync()
     t = 0
     while t < 1.5:
@@ -142,10 +137,14 @@ def fork_up():
     TXT_M_M3_motor.stop()
 
 def fork_down():
-    TXT_M_M3_motor.set_speed(150, Motor.CCW) #Velocidad y direccion
+    TXT_M_M3_motor.set_speed(150, Motor.CCW) #Velocidad y dirección
     TXT_M_M3_motor.start_sync()
     while not TXT_I3_switch.state():
         check_stop()
         sleep(0.01)
     TXT_M_M3_motor.stop()
 ```
+### Resultado y análisis.
+A la fecha no se alcanzo a realizar pruebas del código por lo que se desconoce si realmente funciona o que ajustes hay que realizar.
+Por otra parte se probo a encender los motores de manera individual para comprobar que el diseño permite al modelo hacer los movimientos necesarios para transportar objetos atreves del uso del brazo, con estas pruebas se comprobó que el montaje es capaz de realizar los movimientos necesarios por lo que el comprobar su funcionamiento depende completamente del código.
+

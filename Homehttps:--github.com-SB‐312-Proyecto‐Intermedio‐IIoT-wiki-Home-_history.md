@@ -68,5 +68,41 @@ Durante el proceso se aplicaron estándares básicos de diseño de ingeniería r
 ![Imagen de WhatsApp 2025-08-15 a las 12 55 17_b7496574](https://github.com/user-attachments/assets/0cbd0613-648a-4794-9ff9-eff56268fdbe)
 ![Imagen de WhatsApp 2025-08-20 a las 14 09 54_41cf721d](https://github.com/user-attachments/assets/892ba806-e2d9-4216-9083-110dd83e7710)
 
+### Programación de las rutinas de referencia y de movimiento.
 
+Para este montaje se programaron funciones encargadas de dejar el sistema en el estado inicial y son las siguientes:
+
+`def reference_m1():`
+    `TXT_M_M1_encodermotor.move_to(0, 200)`
+    `TXT_M_M1_encodermotor.start_sync()`
+    `TXT_M_M1_encodermotor.wait_for()`
+    `print("Referencia M1 lista")`
+
+`def reference_m2():`
+    `TXT_M_M2_motor.set_speed(150, Motor.CCW)`
+    `TXT_M_M2_motor.start_sync()`
+    `while not TXT_I2_switch.state():`
+        `check_stop()`
+        `sleep(0.01)`
+    `TXT_M_M2_motor.stop()`
+    `print("Referencia M2 lista")`
+
+`def reference_m3():`
+    `TXT_M_M3_motor.set_speed(150, Motor.CCW)`
+    `TXT_M_M3_motor.start_sync()`
+    `while not TXT_I3_switch.state():`
+        `check_stop()`
+        `sleep(0.01)`
+    `TXT_M_M3_motor.stop()`
+    `print("Referencia M3 lista")`
+
+`def reference_all():`
+    `display.clear()`
+    `display.draw_text(10, 10, "Haciendo referencia...")`
+    `reference_m1()`
+    `reference_m2()`
+    `reference_m3()`
+    `display.clear()`
+    `display.draw_text(10, 10, "Referencia completa")`
+    `sleep(1)`
 

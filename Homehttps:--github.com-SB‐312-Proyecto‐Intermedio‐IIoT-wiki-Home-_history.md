@@ -41,7 +41,7 @@ La implementación del sistema *Almacén de Gran Altura* de fischertechnik junto
 
 Durante la construcción del prototipo del *Almacén de Gran Altura* utilizando fichas de Fischertechnik, la primera restricción de diseño se presentó en la disponibilidad de componentes. El manual de construcción sugería piezas específicas, entre ellas un palo metálico de 260 mm, que no se encontraba disponible dentro del kit. Esta limitación obligó a replantear la continuidad del diseño a partir del paso 4 de las instrucciones. Posteriormente, en la fase del paso 8, esta ausencia se hizo más crítica, ya que el ensamblaje con otras piezas se veía afectado por las dimensiones no estándar de los sustitutos. Otro factor de restricción fue la estabilidad estructural: al implementar variaciones en los ejes y carriles, surgieron problemas de fricción y bloqueo en el motor, lo que obligó a modificar el tornillo vertical inicial por un sistema de carril. Finalmente, hacia el paso 29, las restricciones en la longitud de los palos metálicos impactaron en la distancia de los componentes, reduciendo el espacio disponible y exigiendo ajustes en la disposición del almacén para garantizar la operatividad de la máquina.
 
-[Antes_Despues.pdf](https://github.com/user-attachments/files/21929905/Antes_Despues.pdf)
+<img width="1920" height="1080" alt="Antes_Despues" src="https://github.com/user-attachments/assets/d23e0162-5fd3-4736-b58c-41bd3410be03" />
 
 ### Arquitectura propuesta del sistema (hardware + software)
 

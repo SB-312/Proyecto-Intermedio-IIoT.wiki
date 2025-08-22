@@ -13,7 +13,35 @@ El uso de almacenes automáticos es una tendencia clave en la **industria 4.0**,
 ## Justificación  
 La implementación del sistema *Almacén de Gran Altura* de fischertechnik junto con el controlador ROBO TX Automation Robots y los sensores de fin de carrera permite construir un sistema de almacenamiento automatizado a escala que replica el funcionamiento de los sistemas AS/RS utilizados en la industria. Esto, junto con la programación en ROBO Pro Coding, que cumple el papel de coordinar las acciones de los motores y la lectura de sensores, actúa como la “lógica de control” del sistema, permitiendo la integración de hardware y software en un entorno modular y didáctico.
   
-## Parte II – Solución Propuesta  
+### # Solución Propuesta  
+- Restricciones de diseño identificadas.  
+- Arquitectura propuesta del sistema (hardware + software).  
+- Desarrollo teórico modular: criterios de diseño establecidos.  
+- Estándares de diseño de ingeniería aplicados.
+
+### # Configuración Experimental, Resultados y Análisis  
+- Montaje físico del almacén.  
+- Programación de las rutinas de referencia y de movimiento.  
+- Ejecución de pruebas experimentales.  
+- Análisis de resultados obtenidos.  
+
+### # Autoevaluación del Protocolo de Pruebas  
+- Validación del diseño experimental.  
+- Evaluación de la robustez y confiabilidad de las pruebas.  
+- Identificación de errores y mejoras posibles.  
+
+### # Conclusiones  
+- Principales hallazgos del montaje y la programación.  
+- Lecciones aprendidas en términos de diseño y ejecución.  
+- Proyecciones hacia futuras mejoras o ampliaciones del sistema.  
+
+### # Anexos  
+- Diagramas de conexión.  
+- Fragmentos de código en ROBO Pro Coding.  
+- Fotografías del montaje físico.  
+- Tablas de resultados experimentales. 
+
+## Solución Propuesta  
 ### Restricciones de diseño identificadas
 
 Durante la construcción del prototipo del *Almacén de Gran Altura* utilizando fichas de Fischertechnik, la primera restricción de diseño se presentó en la disponibilidad de componentes. El manual de construcción sugería piezas específicas, entre ellas un palo metálico de 260 mm, que no se encontraba disponible dentro del kit. Esta limitación obligó a replantear la continuidad del diseño a partir del paso 4 de las instrucciones. Posteriormente, en la fase del paso 8, esta ausencia se hizo más crítica, ya que el ensamblaje con otras piezas se veía afectado por las dimensiones no estándar de los sustitutos. Otro factor de restricción fue la estabilidad estructural: al implementar variaciones en los ejes y carriles, surgieron problemas de fricción y bloqueo en el motor, lo que obligó a modificar el tornillo vertical inicial por un sistema de carril. Finalmente, hacia el paso 29, las restricciones en la longitud de los palos metálicos impactaron en la distancia de los componentes, reduciendo el espacio disponible y exigiendo ajustes en la disposición del almacén para garantizar la operatividad de la máquina.
@@ -32,25 +60,4 @@ En cuanto al desarrollo teórico modular, el diseño se fundamentó en criterios
 
 Durante el proceso se aplicaron estándares básicos de diseño de ingeniería relacionados con la ergonomía mecánica, la estabilidad estructural y la eficiencia funcional. En primer lugar, se priorizó la precisión en la alineación de los componentes verticales, garantizando que el movimiento del carril fuera recto y constante. En segundo lugar, se aplicó el principio de minimización de fricción en los puntos de contacto entre el motor y los elementos móviles, lo cual permitió evitar bloqueos y sobrecarga en el sistema. Asimismo, se procuró mantener la proporcionalidad de fuerzas y cargas en la estructura para prevenir desbalances que comprometieran el funcionamiento. Aunque las adaptaciones implicaron alejarse parcialmente del diseño original, se respetaron los estándares de seguridad y confiabilidad en el ensamblaje, asegurando que la máquina cumpliera con su propósito de almacenamiento a pesar de las limitaciones materiales.
 
-## Parte III – Configuración Experimental, Resultados y Análisis  
-- Montaje físico del almacén.  
-- Programación de las rutinas de referencia y de movimiento.  
-- Ejecución de pruebas experimentales.  
-- Análisis de resultados obtenidos.  
-
-## Parte IV – Autoevaluación del Protocolo de Pruebas  
-- Validación del diseño experimental.  
-- Evaluación de la robustez y confiabilidad de las pruebas.  
-- Identificación de errores y mejoras posibles.  
-
-## Parte V – Conclusiones  
-- Principales hallazgos del montaje y la programación.  
-- Lecciones aprendidas en términos de diseño y ejecución.  
-- Proyecciones hacia futuras mejoras o ampliaciones del sistema.  
-
-## Parte VI – Anexos  
-- Diagramas de conexión.  
-- Fragmentos de código en ROBO Pro Coding.  
-- Fotografías del montaje físico.  
-- Tablas de resultados experimentales.  
 

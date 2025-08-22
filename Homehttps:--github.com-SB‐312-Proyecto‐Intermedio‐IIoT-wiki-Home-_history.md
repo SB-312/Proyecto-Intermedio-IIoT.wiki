@@ -1,4 +1,4 @@
-# # # Informe – Montaje y Programación del *Almacén de Gran Altura* de fischertechnik
+### Informe – Montaje y Programación del *Almacén de Gran Altura* de fischertechnik
 
 ## Resumen General  
 El presente documento describe el proceso de montaje y programación del sistema didáctico *Almacén de Gran Altura* de fischertechnik, utilizando el entorno de programación **ROBO Pro Coding** y el controlador **ROBO TX Automation Robots**.  

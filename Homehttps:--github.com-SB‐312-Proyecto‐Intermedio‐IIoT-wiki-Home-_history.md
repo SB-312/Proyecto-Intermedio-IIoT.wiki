@@ -108,3 +108,44 @@ def reference_all():
     sleep(1)
 ---
 
+También se programaron funciones para determinar como se mueve el brazo en cada eje, estas fueron:
+
+```python
+def move_x_to(pos):
+    TXT_M_M1_encodermotor.move_to(pos, 200) #Posicion y velocidad
+    TXT_M_M1_encodermotor.start_sync()
+    TXT_M_M1_encodermotor.wait_for()
+
+def fork_forward():
+    TXT_M_M2_motor.set_speed(150, Motor.CW) #Velocidad y direccion
+    TXT_M_M2_motor.start_sync()
+    while not TXT_I4_switch.state():
+        check_stop()
+        sleep(0.01)
+    TXT_M_M2_motor.stop()
+
+def fork_backward():
+    TXT_M_M2_motor.set_speed(150, Motor.CCW) #Velocidad y direccion
+    TXT_M_M2_motor.start_sync()
+    while not TXT_I2_switch.state():
+        check_stop()
+        sleep(0.01)
+    TXT_M_M2_motor.stop()
+
+def fork_up():
+    TXT_M_M3_motor.set_speed(150, Motor.CW) #Velocidad y direccion
+    TXT_M_M3_motor.start_sync()
+    t = 0
+    while t < 1.5:
+        check_stop()
+        sleep(0.1)
+        t += 0.1
+    TXT_M_M3_motor.stop()
+
+def fork_down():
+    TXT_M_M3_motor.set_speed(150, Motor.CCW) #Velocidad y direccion
+    TXT_M_M3_motor.start_sync()
+    while not TXT_I3_switch.state():
+        check_stop()
+        sleep(0.01)
+    TXT_M_M3_motor.stop()

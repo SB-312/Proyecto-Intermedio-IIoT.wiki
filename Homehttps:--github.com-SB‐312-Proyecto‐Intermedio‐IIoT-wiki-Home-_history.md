@@ -148,3 +148,12 @@ def fork_down():
 A la fecha no se alcanzo a realizar pruebas del código por lo que se desconoce si realmente funciona o que ajustes hay que realizar.
 Por otra parte se probo a encender los motores de manera individual para comprobar que el diseño permite al modelo hacer los movimientos necesarios para transportar objetos atreves del uso del brazo, con estas pruebas se comprobó que el montaje es capaz de realizar los movimientos necesarios por lo que el comprobar su funcionamiento depende completamente del código.
 
+### Conclusiones
+
+El montaje y programación del *Almacén de Gran Altura* de Fischertechnik permitió comprender de manera práctica los principios de funcionamiento de un sistema automatizado de almacenamiento y recuperación (AS/RS). A pesar de las restricciones de diseño, como la ausencia de componentes originales y la necesidad de realizar modificaciones estructurales, fue posible adaptar la arquitectura propuesta garantizando estabilidad mecánica y coherencia con los estándares básicos de diseño de ingeniería.
+
+
+Entre las principales lecciones aprendidas se encuentra la importancia de la adaptabilidad en el diseño, la necesidad de prever la disponibilidad de componentes antes de iniciar el montaje y la relevancia de integrar pruebas modulares para detectar fallos de manera temprana.
+
+Finalmente, este proyecto abre la posibilidad de futuras mejoras, tales como optimizar el código de control, ampliar la capacidad de almacenamiento del sistema, incorporar sensores adicionales para aumentar la precisión y trabajar en la robustez del montaje para acercarse aún más a las condiciones reales de un AS/RS en la industria 4.0.
+

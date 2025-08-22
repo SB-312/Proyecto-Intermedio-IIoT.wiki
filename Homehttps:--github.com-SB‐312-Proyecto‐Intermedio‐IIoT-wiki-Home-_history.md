@@ -72,31 +72,32 @@ Durante el proceso se aplicaron estándares básicos de diseño de ingeniería r
 
 Para este montaje se programaron funciones encargadas de dejar el sistema en el estado inicial y son las siguientes:
 
-`def reference_m1():
+```python
+def reference_m1():
     TXT_M_M1_encodermotor.move_to(0, 200)
     TXT_M_M1_encodermotor.start_sync()
     TXT_M_M1_encodermotor.wait_for()
-    print("Referencia M1 lista")`
+    print("Referencia M1 lista")
 
-`def reference_m2():
+def reference_m2():
     TXT_M_M2_motor.set_speed(150, Motor.CCW)
     TXT_M_M2_motor.start_sync()
     while not TXT_I2_switch.state():
         check_stop()
         sleep(0.01)
     TXT_M_M2_motor.stop()
-    print("Referencia M2 lista")`
+    print("Referencia M2 lista")
 
-`def reference_m3():
+def reference_m3():
     TXT_M_M3_motor.set_speed(150, Motor.CCW)
     TXT_M_M3_motor.start_sync()
     while not TXT_I3_switch.state():
         check_stop()
         sleep(0.01)
     TXT_M_M3_motor.stop()
-    print("Referencia M3 lista")`
+    print("Referencia M3 lista")
 
-`def reference_all():
+def reference_all():
     display.clear()
     display.draw_text(10, 10, "Haciendo referencia...")
     reference_m1()
@@ -104,5 +105,6 @@ Para este montaje se programaron funciones encargadas de dejar el sistema en el 
     reference_m3()
     display.clear()
     display.draw_text(10, 10, "Referencia completa")
-    sleep(1)`
+    sleep(1)
+---
 

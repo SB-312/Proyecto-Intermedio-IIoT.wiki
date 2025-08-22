@@ -65,7 +65,6 @@ Durante el proceso se aplicaron estándares básicos de diseño de ingeniería r
 
 ![Imagen de WhatsApp 2025-08-15 a las 09 48 19_8e6c8a9c](https://github.com/user-attachments/assets/309baf30-da90-4053-be2a-88ca984f916a)
 ![Imagen de WhatsApp 2025-08-15 a las 10 20 35_f4dca6f6](https://github.com/user-attachments/assets/d7d05e3b-2ef6-4a94-8a1c-dbe9a4ae5f07)
-![Imagen de WhatsApp 2025-08-15 a las 12 55 17_b7496574](https://github.com/user-attachments/assets/0cbd0613-648a-4794-9ff9-eff56268fdbe)
 ![Imagen de WhatsApp 2025-08-20 a las 14 09 54_41cf721d](https://github.com/user-attachments/assets/892ba806-e2d9-4216-9083-110dd83e7710)
 
 ### Programación de las rutinas de referencia y de movimiento.
